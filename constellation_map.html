@@ -305,6 +305,9 @@ function addConstellation(name, chains) {
     constellations.push(constellation);
 }
 
+// Sample
+//addStar("alpheratz", "Alpheratz", 0.140, 29.09, 2.06, -0.11);
+
 // Ursa Minor
 addStar("polaris", "Polaris", 2.530, 89.26, 1.98, 0.60);
 addStar("yildun", "", 17.537, 86.59, 4.36, 0.06);
@@ -498,6 +501,11 @@ addStar("mebsuta", "", 6.732, 25.13, 2.98, 1.40);
 addStar("wasat", "", 7.335, 21.98, 3.53, 0.34);
 addStar("propus", "", 6.248, 22.51, 3.28, 1.60);
 addStar("mekbuda", "", 7.069, 20.57, 3.79, 0.80);
+// the arms "κGem" "υGem" "τGem" "θGem" 
+addStar("κGem", "κGem", 7.741, 24.40, 3.57, 0.94);
+addStar("υGem", "υGem", 7.599, 26.90, 4.06, 1.50);
+addStar("τGem", "τGem", 7.186, 30.25, 4.41, 1.16);
+addStar("θGem", "θGem", 6.880, 33.96, 3.60, 0.08);
 
 // Canis Minor
 addStar("procyon", "Procyon", 7.655, 5.22, 0.34, 0.42);
@@ -559,6 +567,31 @@ addStar("enif", "Enif", 21.736, 9.88, 2.39, 1.52);
 addStar("homam", "", 22.691, 10.83, 3.40, -0.09);
 addStar("matar", "", 22.717, 30.22, 2.94, 0.86);
 addStar("biham", "", 22.170, 6.20, 3.53, 0.08);
+
+// Pisces - new add from me and Claude, its a nice start.
+addStar("alrescha", "Alrescha", 2.034, 2.76, 3.82, 0.03);
+addStar("etaPiscium", "Alpherg", 1.525, 15.35, 3.62, 0.98);
+addStar("omicronPiscium", "Torcular", 1.757, 9.16, 4.26, 1.00);
+addStar("nuPiscium", "", 1.691, 5.49, 4.44, 1.37);
+addStar("muPiscium", "", 1.503, 6.14, 4.84, 1.40);
+addStar("epsilonPiscium", "", 1.049, 7.89, 4.28, 0.96);
+addStar("deltaPiscium", "", 0.811, 7.58, 4.43, 1.50);
+addStar("omegaPiscium", "", 23.988, 6.86, 4.01, 0.40);
+addStar("iotaPiscium", "", 23.666, 5.63, 4.13, 0.52);
+addStar("thetaPiscium", "", 23.466, 6.38, 4.28, 0.97);
+addStar("gammaPiscium", "", 23.286, 3.28, 3.69, 0.93);
+addStar("kappaPiscium", "", 23.449, 1.26, 4.94, 0.03);
+addStar("lambdaPiscium", "", 23.701, 1.78, 4.50, 0.17);
+addStar("nineteenPiscium", "", 23.773, 3.49, 5.00, 2.60);
+
+// try'n to add the other fish after pi.  "τPsc" "φPsc" "υPsc"
+addStar("τPsc", "τ Psc", 1.194, 30.09, 4.51, 1.00);
+addStar("φPsc", "φ Psc", 1.229, 24.58, 4.67, 1.00);
+addStar("υPsc", "υ Psc", 1.324, 27.26, 4.74, 0.08);
+addStar("χPsc", "χ Psc", 1.191, 21.03, 4.66, 1.00);
+
+// Dwarf G2938 , it's a tiny one
+addStar("g2938", "G2938", 23.483, 5.23, 4.98, 0.20);
 
 // Aries
 addStar("hamal", "Hamal", 2.120, 23.46, 2.00, 1.15);
@@ -671,8 +704,9 @@ addConstellation("Gemini", [
     ["castor", "pollux"],
     ["castor", "mebsuta", "tejat", "propus"],
     ["pollux", "wasat", "mekbuda", "alhena"],
-    ["mebsuta", "wasat"]
-]);
+    ["mebsuta", "wasat"],
+	["κGem", "υGem", "τGem", "θGem"]
+]); // drawn incorrectly, the arms u and t stars are not pert of the body lines
 addConstellation("Canis Minor", [
     ["gomeisa", "procyon"]
 ]);
@@ -706,6 +740,13 @@ addConstellation("Pegasus", [
     ["markab", "scheat", "alpheratz", "algenib", "markab"],
     ["scheat", "matar"],
     ["markab", "homam", "biham", "enif"]
+]);
+addConstellation("Pisces", [
+    ["alrescha", "nuPiscium", "muPiscium", "epsilonPiscium", "deltaPiscium", "omegaPiscium", "iotaPiscium"],
+    ["gammaPiscium", "kappaPiscium", "lambdaPiscium", "nineteenPiscium", "iotaPiscium", "thetaPiscium", "gammaPiscium"],
+    ["alrescha", "omicronPiscium", "etaPiscium"],
+	["etaPiscium", "φPsc", "υPsc", "τPsc"],
+	["τPsc", "φPsc"]
 ]);
 addConstellation("Aries", [
     ["mesarthim", "sheratan", "hamal", "fortyOneArietis"]
